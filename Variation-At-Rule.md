@@ -11,7 +11,7 @@ A custom at-rule that can wrap one or more CSS rules to conditionally include th
 
 ## Usage
 
-If you were building a test with `-b 1` you could conditionally include rules in CSS for this build only that wouldn't appear when built with `-b 2` with the following:
+If you were building a test with `--data '{"variation": 1}'` you could conditionally include rules in CSS for this build only that wouldn't appear when built with `--data '{"variation": 2}'` with the following:
 
 ### Input
 
@@ -26,7 +26,7 @@ html {
 }
 ```
 
-### Output when built with `-b 1`
+### Output when built with `--data '{"variation": 1}'`
 
 ```css
 html {
@@ -37,7 +37,7 @@ html {
 }
 ```
 
-### Output when built with `-b "something else"`
+### Output when built with `--data '{"variation": "something else"}'`
 
 ```css
 html {
