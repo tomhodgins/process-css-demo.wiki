@@ -2,7 +2,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 ## Custom At-rules
 
-- [`@--reset`](Reset-At-Rule) <sup title="CSS to CSS transformation">CSS→CSS</sup>
+- [`@--reset`](Reset-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`@--variation`](Variation-At-Rule) <sup title="CSS to CSS transformation">CSS→CSS</sup>
 - [`@--element`](Element-Query-At-Rule)<sup title="CSS to JS transformation">CSS→JS</sup>
 - [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">CSS→JS</sup>
