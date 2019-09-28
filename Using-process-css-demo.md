@@ -4,7 +4,7 @@ Download process-css-demo, run `npm install` and optionally `npm link`, then use
 node index.js /path/to/stylesheet.css
 ```
 
-The result will be JavaScript including all of the original styles, plus any runtimes necessary for supporting the custom extensions (if they're a CSS -> JS transformation instead of a simple CSS -> CSS transformation).
+The result will be JavaScript including all of the original styles, plus any runtimes necessary for supporting the custom extensions (if they're a CSS→JS transformation instead of a simple CSS→CSS transformation).
 
 ## Example
 
