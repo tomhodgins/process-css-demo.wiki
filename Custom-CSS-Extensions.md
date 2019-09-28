@@ -11,9 +11,9 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 ## Custom selectors
 
 - [`:--self`](Self-Selector)
-- [`:--overflowed()`](Overflowed-Content-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--previous`](Previous-Sibling-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--has()`](Has-Element-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`:--overflowed()`](Overflowed-Content-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 
 ## Custom Properties
 
