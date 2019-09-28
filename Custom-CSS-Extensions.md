@@ -2,7 +2,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 ## Custom At-rules
 
-- [`@--reset`](Reset-At-Rule)
+- [`@--reset`](Reset-At-Rule) ^CSS→CSS
 - [`@--variation`](Variation-At-Rule)
 - [`@--element`](Element-Query-At-Rule)
 - [`@--document`](Document-At-Rule)
