@@ -3,10 +3,10 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 ## Custom At-rules
 
 - [`@--reset`](Reset-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
-- [`@--variation`](Variation-At-Rule) <sup title="CSS to CSS transformation">CSS→CSS</sup>
-- [`@--element`](Element-Query-At-Rule)<sup title="CSS to JS transformation">CSS→JS</sup>
-- [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">CSS→JS</sup>
-- [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">CSS→CSS</sup>
+- [`@--variation`](Variation-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`@--element`](Element-Query-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 
 ## Custom selectors
 
@@ -14,14 +14,14 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 ## Custom Properties
 
-- [`--clamped-font-size`](Clamped-Font-Size-Property) <sup title="CSS to JS transformation">CSS→JS</sup>
+- [`--clamped-font-size`](Clamped-Font-Size-Property) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 
 ## Custom Functions
 
-- [`--base64-encode()`](Base64-Encode-Function) <sup title="CSS to CSS transformation">CSS→CSS</sup>
-- [`--svg-encode()`](SVG-Encode-Function) <sup title="CSS to CSS transformation">CSS→CSS</sup>
+- [`--base64-encode()`](Base64-Encode-Function) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`--svg-encode()`](SVG-Encode-Function) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 
 ## Custom Units
 
-- [`--ew`, `--eh`, `--emin`, `--emax`](Element-Percentage-Units) Element-percentage units <sup title="CSS to JS transformation">CSS→JS</sup>
-- [`--sw`, `--sh`](Scroll-Percentage-Units) Scroll-percentage units <sup title="CSS to JS transformation">CSS→JS</sup>
+- [`--ew`, `--eh`, `--emin`, `--emax`](Element-Percentage-Units) Element-percentage units <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`--sw`, `--sh`](Scroll-Percentage-Units) Scroll-percentage units <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
