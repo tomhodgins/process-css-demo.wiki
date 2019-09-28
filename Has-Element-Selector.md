@@ -18,3 +18,7 @@ If you wanted to select all `<ul>` and `<ol>` elements, a roundabout way you cou
 ```
 
 This is equivalent to `*:--has(> li)`, in that the original selector to match is `*`, and for all elements matching this, it will check if `:scope > li` matches any elements. If true, this selector will match the element matching the original selector, here `*`, that has an `<li>` as a direct descendant.
+
+## More Reading
+
+- You can read more about [CSS's `:has()` selector on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/:has)
