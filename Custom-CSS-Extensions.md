@@ -11,6 +11,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 ## Custom selectors
 
 - [`:--self`](Self-Selector)
+- [`:--overflowed()`](Overflowed-Content-Selector)
 
 ## Custom Properties
 
