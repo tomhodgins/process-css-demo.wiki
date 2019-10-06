@@ -8,7 +8,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 - [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 
-## Custom selectors
+## Custom pseudo-classes
 
 - [`:--self`](Self-Selector)
 - [`:--first`](First-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
