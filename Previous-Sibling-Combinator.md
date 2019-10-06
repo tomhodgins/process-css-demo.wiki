@@ -1,4 +1,4 @@
-A custom selector that allows authors to target the element directly preceding another element in HTML.
+A custom combinator that allows authors to target the element directly preceding another element in HTML.
 
 ```enbf
 <target> /--previous/ { <list of declarations> }
