@@ -15,3 +15,7 @@ If you had a `<div class=target>` following an `<h2>` and you wanted to target t
   background: lime;
 }
 ```
+
+## More Info
+
+- This feature automatically uses [jsincss-previous-selector](https://github.com/tomhodgins/jsincss-previous-selector) plugin for support in the browser.
