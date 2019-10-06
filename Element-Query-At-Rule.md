@@ -14,7 +14,7 @@ A simple implementation of element queries you can use this either for scoped st
 
 ## Usage
 
-The following element query would apply the styles to any `<nav> or `<aside>` if they were 500px or wider:
+The following element query would apply the styles to any `<nav>` or `<aside>` if they were 500px or wider:
 
 ```css
 @--element nav, aside and (min-width: 500) {
