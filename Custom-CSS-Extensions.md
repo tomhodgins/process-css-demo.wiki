@@ -11,11 +11,20 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 ## Custom selectors
 
 - [`:--self`](Self-Selector)
-- [`:--previous`](Previous-Sibling-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`:--first`](First-Match-Selector)
+- [`:--last`](Last-Match-Selector)
 - [`:--has()`](Has-Element-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--string-match()`](String-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--regexp-match()`](Regexp-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--overflowed()`](Overflowed-Content-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`:--xpath()`](XPath-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+
+## Custom Combinators 
+
+- [`/--previous/`](Previous-Sibling-Combinator) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`/--elder/`](Elder-Sibling-Combinator) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`/--parent/`](Parent-Element-Combinator) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`/--closest/`](Closest-Ancestor-Combinator) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 
 ## Custom Properties
 
