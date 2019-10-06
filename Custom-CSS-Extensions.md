@@ -11,8 +11,8 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 ## Custom selectors
 
 - [`:--self`](Self-Selector)
-- [`:--first`](First-Match-Selector)
-- [`:--last`](Last-Match-Selector)
+- [`:--first`](First-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`:--last`](Last-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--has()`](Has-Element-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--string-match()`](String-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--regexp-match()`](Regexp-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
