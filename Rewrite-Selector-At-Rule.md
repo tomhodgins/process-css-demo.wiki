@@ -2,7 +2,7 @@ A custom at rule that rewrites all of the selectors of top-level rules for the C
 
 ## Syntax
 
-```bend
+```ebnf
 @--rewrite-selector <function list> { <list of css rules> }
 ```
 
