@@ -6,7 +6,7 @@ A custom (limited) implementation of the `@docment` at-rule on the standards tra
 @--document <function list> { <list of css rules> }
 ```
 
-- <function list> is one or more of the following in a comma-separated list: url(), url-prefix() domain(), regexp()
+- <function list> is one or more of the following in a comma-separated list: `url()`, `url-prefix()`, `domain()`, `regexp()`
 
 ## Usage
 
