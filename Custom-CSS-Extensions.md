@@ -7,6 +7,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 - [`@--element`](Element-Query-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`@--rewrite-selector`](Rewrite-Selector-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 
 ## Custom Pseudo-classes
 
