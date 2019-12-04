@@ -6,7 +6,7 @@ A custom at rule that rewrites all of the selectors of top-level rules for the C
 @--rewrite-selector <function list> { <list of css rules> }
 ```
 
-- `<function list>` is one or more of the following in a comma-separated list: `prefix()`, suffix()`, `replace()`
+- `<function list>` is one or more of the following in a comma-separated list: `prefix()`, `suffix()`, `replace()`
 
 ## Usage
 
