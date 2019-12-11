@@ -6,7 +6,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 - [`@--variation`](Variation-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`@--element`](Element-Query-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--min-width`](Min-Width-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
-- [`@--,ax-width`](Max-Width-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`@--max-width`](Max-Width-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`@--rewrite-selector`](Rewrite-Selector-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
