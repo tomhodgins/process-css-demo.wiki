@@ -1,9 +1,9 @@
-A simple shorthand for writing a media query for `@media (min-width: x) {}` as `@--min-width x {}` instead.
+A simple shorthand for writing a media query for `@media (min-width: ) {}` as `@--min-width {}` instead.
 
 ## Syntax
 
 ```ebnf
-@--min-width <mf-value> [and <condition>*] { <list of css rules> }
+@--min-width <mf-value> { <list of css rules> }
 ```
 
 - `<mf-value>` is a valid CSS media feature value, one of `<number>`, `<dimension>`, `<ident>`, `<ratio>`
