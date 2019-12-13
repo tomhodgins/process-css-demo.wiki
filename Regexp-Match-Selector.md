@@ -20,7 +20,7 @@ Suppose you had three list items:
 You could write a selector to target anything that looks like Truffle/Trifle with the regex:
 
 ```css
-li:--regexp-match("Tr[ui]ff?le") {
+li:--regexp-match(Tr[ui]ff?le) {
   color: lime;
 }
 ```
