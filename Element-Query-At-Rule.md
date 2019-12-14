@@ -27,7 +27,7 @@ The following element query would apply the styles to any `<nav>` or `<aside>` i
 The following element query would target all `<input>` tags in the document, and apply a CSS rule to that element any time it had 5+ characters of text content inside:
 
 ```css
-@element input and (min-characters: 5) {
+@--element input and (min-characters: 5) {
   :--self {
     background: lime
   }
