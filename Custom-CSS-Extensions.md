@@ -37,6 +37,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 - [`--base64-encode()`](Base64-Encode-Function) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`--svg-encode()`](SVG-Encode-Function) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`--mimic()`](Mimic-Function) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 
 ## Custom Units
 
