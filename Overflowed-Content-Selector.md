@@ -25,3 +25,15 @@ textarea:--overflowed(top, left) {
   color: hotpink;
 }
 ```
+
+## Hint: When to Reprocess
+
+The JS runtime that powers this feature normally reprocesses styles on `load`, `resize`, `input`, and `click` events on the `window` object. For this feature we may want to add additional event listeners to reprocess the styles on `scroll` events as well, either listening to `document.scrollingElement` or `scroll` on `window`, or by listening to the `scroll` event on whatever tags you're styling. For the examples above styling a `<textarea>` it might be smart to add something like this to your page as well:
+
+```js
+document.querySelectorAll('textarea').forEach(tag =>
+  tag.addEventListener('scroll', event =>
+    window.dispatchEvent(new CustomEvent('reprocess'))
+  )
+)
+```
