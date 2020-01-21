@@ -43,3 +43,7 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 - [`--ew`, `--eh`, `--emin`, `--emax`](Element-Percentage-Units) Element-percentage units <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`--sw`, `--sh`](Scroll-Percentage-Units) Scroll-percentage units <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+
+## Custom Annotations
+
+- [`!--immutable`](Immutable-Annotation) property values
