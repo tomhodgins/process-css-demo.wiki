@@ -46,4 +46,4 @@ These CSS extensions work by parsing a CSS stylesheet and processing each top-le
 
 ## Custom Annotations
 
-- [`!--immutable`](Immutable-Annotation) property values
+- [`!--immutable`](Immutable-Annotation) property values <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
