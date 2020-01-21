@@ -1,5 +1,9 @@
 These CSS extensions work by parsing a CSS stylesheet and processing each top-level rule. If it finds something it's looking for it will either transform the information from CSS into CSS output, or if it's a feature that requires JavaScript at runtime in order to support, it will automatically generate and output all of the runtime information required to support the features used.
 
+## Nesting
+
+This package uses [anesthetic](https://github.com/tomhodgins/anesthetic) to support nesting CSS rules inside custom properties, more info in the [anesthetic README](https://github.com/tomhodgins/anesthetic/blob/master/README.md)
+
 ## Custom At-rules
 
 - [`@--reset`](Reset-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
