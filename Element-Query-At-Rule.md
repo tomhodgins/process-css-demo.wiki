@@ -9,7 +9,7 @@ A simple implementation of element queries you can use this either for scoped st
 - `<selector list>` is a comma separated list of CSS selectors
 - `<condition>` looks like (`<feature>`: `<breakpoint>`)
 - `<feature>` is any of: `min-width`, `max-width`, `min-height`, `max-height`, `min-children`, `children`, `max-children`, `min-characters`, `characters`, `max-characters`, `min-scroll-x`, `max-scroll-x`, `min-scroll-y`, `max-scroll-y`, `min-aspect-ratio`, `max-aspect-ratio`, `orientation`
-- `<breakpoint>` is either a unitless number (e.g. `5`, `1.777`) or one of the following strings for the `orientation` feature: `portrait`, `square`, `landscape`
+- `<breakpoint>` is either a unitless number (e.g. `5`, `1.777`) or one of the following strings for the `orientation` feature: `'portrait'`, `'square'`, `'landscape'`
 - `<list of css rules>` is a list of CSS rules to be added to the CSS output, using the selector `:--self` as a placeholder to represent each matching element in the page
 
 ## Usage
