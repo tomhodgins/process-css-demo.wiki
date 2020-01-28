@@ -24,6 +24,7 @@ This package uses [anesthetic](https://github.com/tomhodgins/anesthetic) to supp
 - [`:--string-match()`](String-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--regexp-match()`](Regexp-Match-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--overflowed()`](Overflowed-Content-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
+- [`:--tag-name()`](Tag-Name-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`:--xpath()`](XPath-Selector) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 
 ## Custom Combinators 
