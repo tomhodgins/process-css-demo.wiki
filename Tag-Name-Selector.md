@@ -11,10 +11,10 @@ A custom pseudo-class-style selector to allow CSS authors the ability to target 
 
 Suppose you have HTML like this that you wanted to target:
 
-```
-<custom-tag-one></custom-tag-one>
-<custom-tag-two></custom-tag-two>
-<custom-tag-three></custom-tag-three>
+```html
+<custom-tag-one>One</custom-tag-one>
+<custom-tag-two>Two</custom-tag-two>
+<custom-tag-three>Three</custom-tag-three>
 ```
 
 You could write a CSS selector list to target all elements like this:
@@ -22,23 +22,31 @@ You could write a CSS selector list to target all elements like this:
 ```css
 custom-tag-one,
 custom-tag-two,
-custom-tag-three {}
+custom-tag-three {
+  color: lime;
+}
 ```
 
 Or you could use `:--tag-name()` with the `^` method to match tag names that _start with_ the given selector part:
 
 ```css
-:--tag-name(^ custom-tag-) {}
+:--tag-name(^ custom-tag-) {
+  color: lime;
+}
 ```
 
 Alternatively if you wanted to target any tag name that includes `-tag-` in the name anywhere, you could use the `*` method to match tag names that _include_ the given selector part:
 
 ```css
-:--tag-name(* -tag-) {}
+:--tag-name(* -tag-) {
+  color: lime;
+}
 ```
 
 Lastly, you can use the `$` method to match tag names that _end with_ the given selector part. Here we can match only the `<custom-tag-one>` element because it's the only one whose tag name ends with `-one`:
 
 ```css
-:--tag-name($ -one) {}
+:--tag-name($ -one) {
+  color: lime;
+}
 ```
