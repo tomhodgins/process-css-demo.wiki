@@ -14,6 +14,7 @@ This package uses [anesthetic](https://github.com/tomhodgins/anesthetic) to supp
 - [`@--document`](Document-At-Rule) <sup title="CSS to JS transformation">**CSS**→**JS**</sup>
 - [`@--important`](Important-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 - [`@--rewrite-selector`](Rewrite-Selector-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
+- [`@--custom-units`](Custom-Units-At-Rule) <sup title="CSS to CSS transformation">**CSS**→**CSS**</sup>
 
 ## Custom Pseudo-classes
 
