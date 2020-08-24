@@ -10,7 +10,7 @@ A custom implementation of the [`@property` at-rule](https://drafts.css-houdini.
 }
 ```
 
-- `<dashed-ident>`
+- `<dashed-ident>` representing the name of the custom property you're registering
 
 - a list of properties including `syntax: ;`, `inherits: ;`, and `initial-value: ;`
 
